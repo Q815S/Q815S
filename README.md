@@ -1,5 +1,4 @@
 # Hi there, I'm Q815S 👋
-
 <a href="https://git.io/typing-svg">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.herokuapp.com?font=Google+Sans+Flex&weight=600&size=30&pause=1000&color=F7F7F7&center=false&vCenter=true&width=650&lines=Progress+for+Humanity.;AI+Researcher+bridging+Technology+and+Value.;Mobility+%26+AI%2FSW+Technology+Enthusiast.">
@@ -11,7 +10,8 @@
 ### 🚀 **About Me**
 I am a researcher and developer who finds joy in **discovering inefficiencies in reality and solving them through technology.**  
 
-- 🔭 Currently working as an AI Researcher & SW Developer
+-  Worked as an AI PM & SW Developer
+
 ### 🛠 **Tech Stack**
 <div align="left">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
